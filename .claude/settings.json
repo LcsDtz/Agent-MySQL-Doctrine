@@ -1,0 +1,49 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Grep",
+      "Glob",
+      "Skill(mysql-sql)",
+      "Skill(doctrine-querybuilder)",
+      "Skill(sql-performance)"
+    ],
+    "ask": [
+      "PowerShell(mysql *)",
+      "PowerShell(mariadb *)",
+      "PowerShell(php bin/console dbal:run-sql *)",
+      "PowerShell(php bin/console doctrine:query:sql *)"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Read(**/.env)",
+      "Read(**/.env.*)",
+      "Read(./config/secrets/**)",
+      "PowerShell(php bin/console doctrine:migrations:migrate *)",
+      "PowerShell(php bin/console doctrine:migrations:execute *)",
+      "PowerShell(php bin/console doctrine:schema:update *)",
+      "PowerShell(php bin/console doctrine:schema:drop *)",
+      "PowerShell(php bin/console doctrine:database:drop *)",
+      "PowerShell(php bin/console doctrine:fixtures:load *)",
+      "PowerShell(git status*)",
+      "PowerShell(git log*)",
+      "PowerShell(*.env*)",
+      "PowerShell(*secrets*)",
+      "PowerShell(*mysqldump*)",
+      "PowerShell(*INTO OUTFILE*)",
+      "PowerShell(*into outfile*)",
+      "PowerShell(*DROP *)",
+      "PowerShell(*drop *)",
+      "PowerShell(*TRUNCATE *)",
+      "PowerShell(*truncate *)",
+      "PowerShell(*ALTER *)",
+      "PowerShell(*alter *)",
+      "PowerShell(*DELETE *)",
+      "PowerShell(*delete from*)",
+      "PowerShell(*UPDATE *)",
+      "PowerShell(*INSERT *)",
+      "PowerShell(*insert into*)"
+    ]
+  }
+}

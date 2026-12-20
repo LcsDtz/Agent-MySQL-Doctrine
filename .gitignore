@@ -1,0 +1,4 @@
+tests/routing/results/
+.claude/settings.local.json
+.env
+.env.*
