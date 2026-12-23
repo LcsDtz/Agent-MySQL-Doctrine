@@ -1,6 +1,8 @@
 # Agent MySQL - Doctrine
 
-> 🎯 **Pourquoi ce projet ?** Ce projet d'agent a pour but de renforcer mon CV et mon portfolio : https://lucas-dentz-portfolio.vercel.app
+> 🎯 **Pourquoi cet agent ?** Entre une requête lente, un problème N+1 ou une traduction du SQL vers Doctrine, trouver la cause prend du temps. Cet agent va à l'essentiel en ne lisant que le code et le schéma nécessaires.
+>
+> Présenté sur mon [portfolio](https://lucas-dentz-portfolio.vercel.app).
 
 Agent [Claude Code](https://claude.com/claude-code) spécialisé **MySQL / MariaDB, SQL et Doctrine ORM** pour développeurs Symfony. Il écrit et corrige des requêtes SQL, les traduit en QueryBuilder/DQL/méthodes de Repository, analyse la performance (index, EXPLAIN), détecte les problèmes N+1 et lit le schéma depuis les entités et migrations.
 
